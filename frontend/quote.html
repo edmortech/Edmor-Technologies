@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request a Quote | Edmor Technologies</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Request a Quote</h1>
+                <p>Let us know your needs, and we'll provide a custom estimate.</p>
+            </div>
+        </section>
+
+        <!-- Quote Form Section -->
+        <section class="section">
+            <div class="container">
+                <div class="form-card" style="max-width: 800px; margin: auto;">
+                    <form id="quote-form">
+                        <div class="form-grid-2">
+                            <div class="form-group">
+                                <label for="quote-name">Full Name</label>
+                                <input type="text" id="quote-name" name="name" placeholder="e.g., John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="quote-email">Email Address</label>
+                                <input type="email" id="quote-email" name="email" placeholder="e.g., john.doe@example.com" required>
+                            </div>
+                        </div>
+
+                        <div class="form-grid-2">
+                            <div class="form-group">
+                                <label for="quote-phone">Phone Number</label>
+                                <input type="tel" id="quote-phone" name="phone" placeholder="e.g., 07XX XXX XXX" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="quote-service">Service of Interest</label>
+                                <select id="quote-service" name="service" required>
+                                    <option value="" disabled selected>Please select a service...</option>
+                                    <option value="Networking">Networking Solutions</option>
+                                    <option value="CCTV">CCTV & Security Systems</option>
+                                    <option value="Web Design">Web Design & Development</option>
+                                    <option value="IT Support">IT Support & Maintenance</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="quote-details">Project Details</label>
+                            <textarea id="quote-details" name="details" rows="6" placeholder="Describe your project, requirements, or any questions you have..." required></textarea>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary btn-full">Submit Request</button>
+                        </div>
+
+                        <p id="form-status" class="form-status"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+   <div id="footer-placeholder"></div>
+
+   <script src="js/include.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

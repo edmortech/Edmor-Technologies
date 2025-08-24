@@ -1,0 +1,29 @@
+.logo {
+    display: inline-block; /* Allows for setting width and height */
+    max-width: 100px; /* Adjust as needed */
+    height: auto; /* Maintain aspect ratio */
+}
+
+/* Styling for the logo image */
+.logo img {
+    display: block; /* Removes extra space below the image */
+    width: 100%;
+    height: auto; /* Maintain aspect ratio */
+}
+
+/* Styling for the fallback text (alt text) */
+.logo img[alt] {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #ffff;
+    text-decoration: none;
+    text-align: center;
+    line-height: 1.5;
+}
+
+/* Media query for smaller screens */
+@media screen and (max-width: 768px) {
+    .logo {
+        max-width: 150px; /* Adjust for smaller screens */
+    }
+}

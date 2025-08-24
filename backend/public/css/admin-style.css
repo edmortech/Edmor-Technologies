@@ -1,0 +1,65 @@
+:root {
+    --bg-color: #f4f7fa;
+    --sidebar-bg: #2c3e50;
+    --text-color: #34495e;
+    --light-text-color: #ecf0f1;
+    --primary-color: #3498db;
+    --primary-hover: #2980b9;
+    --secondary-color: #95a5a6;
+    --secondary-hover: #7f8c8d;
+    --danger-color: #e74c3c;
+    --danger-hover: #c0392b;
+    --border-color: #e1e5e8;
+    --card-bg: #ffffff;
+    --font-family: 'Inter', sans-serif;
+}
+body { font-family: var(--font-family); background-color: var(--bg-color); color: var(--text-color); margin: 0; line-height: 1.5; }
+
+/* --- Login Page --- */
+.login-container { display: flex; align-items: center; justify-content: center; height: 100vh; }
+.login-box { background: var(--card-bg); padding: 2.5rem; border-radius: 8px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); width: 100%; max-width: 400px; text-align: center; }
+.login-box h2 { margin-top: 0; margin-bottom: 1.5rem; }
+.login-form .form-group { text-align: left; margin-bottom: 1.5rem; }
+.login-form label { display: block; margin-bottom: 0.5rem; font-weight: 600; }
+.login-form input { width: 100%; padding: 0.75rem; border: 1px solid var(--border-color); border-radius: 5px; font-size: 1rem; }
+.error-message { color: var(--danger-color); background-color: rgba(231, 76, 60, 0.1); padding: 0.75rem; border-radius: 5px; margin-bottom: 1.5rem; }
+
+/* --- Main Admin Layout --- */
+.admin-wrapper { display: flex; min-height: 100vh; }
+.admin-nav { width: 250px; background-color: var(--sidebar-bg); color: var(--light-text-color); display: flex; flex-direction: column; flex-shrink: 0; }
+.admin-nav .logo { font-size: 1.25rem; font-weight: 700; padding: 1.5rem; display: block; text-align: center; color: #fff; text-decoration: none; }
+.admin-nav ul { list-style: none; padding: 0; margin: 0; flex-grow: 1; }
+.admin-nav a { color: var(--light-text-color); text-decoration: none; display: block; padding: 1rem 1.5rem; transition: background-color 0.2s; }
+.admin-nav a:hover { background-color: rgba(255,255,255,0.05); }
+.nav-footer { padding: 1.5rem; border-top: 1px solid #34495e; }
+.logout-btn { text-align: center; background-color: rgba(231, 76, 60, 0.2); border-radius: 5px; }
+.logout-btn:hover { background-color: rgba(231, 76, 60, 0.4); }
+
+.admin-main-content { flex-grow: 1; padding: 2rem; }
+
+/* --- General Admin Elements --- */
+.page-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; }
+.page-header h1 { margin: 0; }
+
+.btn { padding: 0.6rem 1.2rem; border-radius: 5px; border: none; cursor: pointer; font-weight: 600; text-decoration: none; display: inline-block; }
+.btn-primary { background-color: var(--primary-color); color: #fff; }
+.btn-primary:hover { background-color: var(--primary-hover); }
+.btn-secondary { background-color: var(--secondary-color); color: #fff; }
+.btn-secondary:hover { background-color: var(--secondary-hover); }
+.btn-danger { background-color: var(--danger-color); color: #fff; }
+.btn-danger:hover { background-color: var(--danger-hover); }
+
+/* --- Table Styles --- */
+.table-container { background: var(--card-bg); border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); overflow: hidden; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 1rem; text-align: left; border-bottom: 1px solid var(--border-color); }
+th { background-color: #f8f9fa; font-weight: 600; }
+.product-thumb { width: 50px; height: 50px; object-fit: cover; border-radius: 5px; }
+.action-buttons { display: flex; gap: 0.5rem; }
+.action-buttons form { margin: 0; }
+
+/* --- Form Styles (Add/Edit) --- */
+.content-form { max-width: 800px; background: var(--card-bg); padding: 2rem; border-radius: 8px; }
+.content-form .form-group { margin-bottom: 1.5rem; }
+.content-form label { display: block; margin-bottom: 0.5rem; font-weight: 600; }
+.content-form input, .content-form textarea, .content-form select { width: 100%; padding: 0.75rem; border: 1px solid var(--border-color); border-radius: 5px; font-size: 1rem; font-family: inherit; }

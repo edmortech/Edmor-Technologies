@@ -1,0 +1,49 @@
+[
+  {
+    "id": "d4592c57-d28f-43ce-850b-aae60fb1ebbb",
+    "name": "Rj45",
+    "category": "others",
+    "price": 10,
+    "image": "uploads/image-1753525181449.jpeg",
+    "description": "easy plugin"
+  },
+  {
+    "id": "5f7667bd-9d5e-46ca-952c-36242e610389",
+    "name": "patch lead",
+    "category": "Networking",
+    "price": 150,
+    "image": "uploads/image-1753529617064.jpeg",
+    "description": "3M"
+  },
+  {
+    "id": "e6bdc4af-8ba9-494a-8352-9a9194411492",
+    "name": "CAT6 UTP cable",
+    "category": "Networking",
+    "price": 5500,
+    "image": "uploads/image-1753606147906.jpeg",
+    "description": "305M durable ethernet cable"
+  },
+  {
+    "id": "f7402aaa-1b5f-432c-90f9-cadbae3f7807",
+    "name": "Hp 1030 g7",
+    "category": "laptops",
+    "price": 50000,
+    "images": [
+      "uploads/images-1755787161296.jpg"
+    ],
+    "image": "uploads/images-1755787161296.jpg",
+    "description": "Hp elitebook 1030 g7\r\ncorei7, 10th gen,16gb+512gb SSD"
+  },
+  {
+    "id": "30d04b73-fdf2-462f-8a27-34495392c958",
+    "name": "HP EliteBook 840 G6 ",
+    "category": "laptops",
+    "price": 33000,
+    "images": [
+      "uploads/images-1755786848675.jpg",
+      "uploads/images-1755786848681.png"
+    ],
+    "image": "uploads/images-1755786848675.jpg",
+    "description": "Core-i7-8th Gen 8 GB RAM 256 GB SSD 14\" Display"
+  }
+]
